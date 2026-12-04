@@ -15399,7 +15399,7 @@
   },
   "call-of-duty-zombies-2016": {
    "status": "none",
-   "checked": "2026-10-20",
+   "checked": "2026-12-04",
    "mv": 2
   },
   "callums-spellbook-the-dragon-prince-2020": {
@@ -38637,7 +38637,7 @@
   },
   "harbinger-renegade-2016": {
    "status": "none",
-   "checked": "2026-10-20",
+   "checked": "2026-12-04",
    "mv": 2
   },
   "harbinger-wars-2-2018": {
@@ -46012,9 +46012,22 @@
    "mv": 2
   },
   "joyride-2016": {
-   "status": "none",
-   "checked": "2026-10-20",
-   "mv": 2
+   "status": "ok",
+   "checked": "2026-12-04",
+   "mv": 2,
+   "id": 18033,
+   "name": "Joyride",
+   "desc": "What’s to Love: After working together on Hacktivist and Maze Runner: The Scorch Trials Official Graphic Novel Prelude, the writing duo of Jackson Lanzing and Collin P. Kelly (Batman and Robin Eternal) join forces once again with artist Marcus To (New Warriors, The Flash: Season Zero) for their first creator-owned series that takes readers to the stars in this space epic with a punk-rock attitude, perfect for fans of Young Avengers and Runaways.\n\nWhat It Is: In the future, Earth sucks. The stars have been blocked out for so long that people have forgotten there was anything else besides the dumb World Government Alliance watching over them, training children to join the militarized Allied Youth and eliminating all resistance with a giant ray gun. Uma Akkolyte is a girl who shoots first and leaps before she looks, and when she gets a strange message from outside the barricades of SafeSky, she jacks a spaceship and punches through the stratosphere with an unlikely crew of teens who are totally not ready for what they’re about to find.",
+   "descSource": "issue1",
+   "genres": [
+    "Action",
+    "Science Fiction"
+   ],
+   "publisher": "Boom! Studios",
+   "seriesStatus": "Completed",
+   "yearBegan": 2016,
+   "yearEnd": 2017,
+   "url": "https://metron.cloud/series/joyride-2016/"
   },
   "jp-roths-ancient-dreams-2021": {
    "status": "none",
