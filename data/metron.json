@@ -978,6 +978,11 @@
    "checked": "2026-12-01",
    "mv": 2
   },
+  "absolute-batman-beyond-ark-m-2026": {
+   "status": "none",
+   "checked": "2026-12-16",
+   "mv": 2
+  },
   "absolute-carnage-2019": {
    "status": "ok",
    "checked": "2026-10-19",
@@ -12918,6 +12923,23 @@
    "checked": "2026-12-04",
    "mv": 2
   },
+  "black-widow-black-white-red-room-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17854,
+   "name": "Black Widow: Black, White & Red Room",
+   "desc": "The critically acclaimed BLACK, WHITE AND BLOOD format returns to spotlight two of the most lethal women in the Marvel Universe — Black Widow and Yelena Belova — and the diabolical Red Room that forged them into who they are! Histories will be explored and secrets revealed! Don't miss this bold and innovative anthology series!",
+   "descSource": "issue1",
+   "genres": [
+    "Super-Hero"
+   ],
+   "publisher": "Marvel",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/black-widow-black-white-red-room-2027/"
+  },
   "black-widow-infinity-comic-2021": {
    "status": "none",
    "checked": "2026-12-05",
@@ -17534,6 +17556,21 @@
    "yearEnd": 2025,
    "url": "https://metron.cloud/series/christmas-365-2024/"
   },
+  "christmas-darkness-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17861,
+   "name": "Christmas Darkness",
+   "desc": "Light all the candles you want, the darkness will still swallow you whole with this collection of seasonal shorts!\n\nIn \"What Child Is This,\" a simple carpenter becomes witness to a great becoming as the virgin girl in his charge gives birth to an occurrence beyond all reason, by Benito Cereno and Miklós Felvidéki.\n\nThen in Joni Hägg and Sami Kivelä's \"Nuutipukki,\" a Nordic folkish tradition turns into a perennial nightmare when the annual visitor isn’t a cheery old elf, but his twisted counterpart instead...\n\nAnd get a taste of Hanukkah Horror with “Each Light Brings More Shayd” from Elie Lichtschein, an unsettling exploration of the ties that bind us, and shapeshifting chicken-footed demons.",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Boom! Studios",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/christmas-darkness-2026/"
+  },
   "chronicles-of-the-dragon-knights-2016": {
    "status": "none",
    "checked": "2026-12-06",
@@ -19807,6 +19844,11 @@
    "yearBegan": 2026,
    "yearEnd": null,
    "url": "https://metron.cloud/series/cult-of-the-lamb-last-sacrament-special-2026/"
+  },
+  "cult-of-the-lamb-pilgrim-2026": {
+   "status": "none",
+   "checked": "2026-12-16",
+   "mv": 2
   },
   "cuphead-2020": {
    "status": "none",
@@ -39865,6 +39907,24 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/hellboy-in-hell-nothing-but-blood-2026/"
   },
+  "hellboy-in-hell-parade-of-horrors-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17856,
+   "name": "Hellboy in Hell: Parade of Horrors",
+   "desc": "Hellboy’s search for a drink in Hell leads through a cemetery to a macabre procession in honor of Satan’s death, but the demons are not all so happy after their Lord was murdered.\n\nMike Mignola, artist Márk Lászlo (Hellboy and the B.P.R.D.: Professor Harvey is Gone) colorist Dave Stewart, and letterer Clem Robins for this morbid celebration in the pits of Pandemonium.",
+   "descSource": "issue1",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "publisher": "Dark Horse Comics",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/hellboy-in-hell-parade-of-horrors-2026/"
+  },
   "hellboy-in-love-2022": {
    "status": "ok",
    "checked": "2026-10-20",
@@ -49429,6 +49489,21 @@
    "yearBegan": 2020,
    "yearEnd": null,
    "url": "https://metron.cloud/series/la-diabla-2020/"
+  },
+  "la-mancha-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17859,
+   "name": "La Mancha",
+   "desc": "In an era between the age of knights and modern life sits Don Quixote, a man whose love of that bygone era sends him on a bloody spree of mayhem across the land of La Mancha to save the world. With a reluctant assistant, Sancho Panza, at his side, the delusional knight leaves a trail of bodies behind him and tilts at windmills in search of an evil enchanter, dedicating it all to the object of his storybook delusion — Dulcinea del Toboso. Dulcinea, a farm girl working to keep her family’s farm alive, is forced to leave her life behind and take up arms to stop this murderous stranger and defend the one thing that she truly owns: her name.\n\nAcclaimed creators Christopher Sebela and Ibrahim Moustafa join forces to reimagine one of literature’s most iconic stories as a brutal, darkly funny tale of obsession, identity and the danger of believing your own legend.",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Mad Cave Studios",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/la-mancha-2026/"
   },
   "la-mano-del-destino-2021": {
    "status": "none",
@@ -81591,6 +81666,23 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/tales-of-the-green-lantern-corps-guy-gardner-2026/"
   },
+  "tales-of-the-green-lantern-corps-training-day-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17847,
+   "name": "Tales of the Green Lantern Corps: Training Day",
+   "desc": "IT TAKES MORE THAN A RING TO BE A GREEN LANTERN! Join the Lanterns at the beginning of their careers as they learn the inner workings of Oa. Hal Jordan must escape a deadly forest to prove his worth... without using his powers. Sinestro, trying to make his mark, struggles with the methods of his new partner. Kilowog's battles with loneliness land his home planet in danger. They'll have to dig deep to find their willpower as their choices forge their present-day selves.",
+   "descSource": "issue1",
+   "genres": [
+    "Super-Hero"
+   ],
+   "publisher": "DC Comics",
+   "seriesStatus": "Completed",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/tales-of-the-green-lantern-corps-training-day-2027/"
+  },
   "tales-of-the-human-target-2022": {
    "status": "ok",
    "checked": "2026-10-18",
@@ -81635,6 +81727,21 @@
    "yearBegan": 2026,
    "yearEnd": null,
    "url": "https://metron.cloud/series/tales-of-the-teenage-mutant-ninja-turtles-coastal-chaos-2026/"
+  },
+  "tales-of-the-teenage-mutant-ninja-turtles-tear-in-time-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17860,
+   "name": "Tales of the Teenage Mutant Ninja Turtles: Tear in Time",
+   "desc": "It's time for another Tale of the TMNT! The Turtles are traveling through time, and this time it isn't all fun and video games. In the far-off and totally not far-out future of 2037, the world is under Triceraton control! Everyone's favorite Timestress, Renet, recruits the Turtles to the future to save their slightly older, no-longer-teenage friends from Triceraton destruction!",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "IDW Publishing",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/tales-of-the-teenage-mutant-ninja-turtles-tear-in-time-2026/"
   },
   "tales-of-the-titans-2023": {
    "status": "ok",
@@ -84820,6 +84927,21 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/the-darkness-2025/"
   },
+  "the-darkness-30th-anniversary-art-gallery-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17627,
+   "name": "The Darkness 30th Anniversary Art Gallery",
+   "desc": "Top Cow celebrates the 30th Anniversary of THE DARKNESS with this special edition art collection featuring selected imagery that spans the entire 30-year legacy of THE DARKNESS. Includes iconic covers, sketches, process and promotional pieces, plus commentary from MARC SILVESTRI and JOE BENITEZ, on some of their favorite works and more!",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Image Comics",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/the-darkness-30th-anniversary-art-gallery-2026/"
+  },
   "the-darkness-anniversary-collection-2017": {
    "status": "none",
    "checked": "2026-12-05",
@@ -84839,6 +84961,21 @@
    "yearBegan": 2026,
    "yearEnd": null,
    "url": "https://metron.cloud/series/the-darkness-versus-angelus-2026/"
+  },
+  "the-darkness-vs-the-magdalena-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17845,
+   "name": "The Darkness vs. The Magdalena",
+   "desc": "THE MAGDALENA RETURNS! Like most supernatural do-gooders, the Order of the Magdalena has tangled with Darkness wielders over the centuries... but their histories are more intertwined than most. In this oversized special, witness the Darkness' influence over the Warriors of the Blood Divine in three different stories, from 0 AD Istanbul all the way up to the grungy, industrial 1990s. Featuring a chapter showcasing Top Cow's 2026 Talent Hunt winner Zul Kamarrudin!",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Image Comics",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/the-darkness-vs-the-magdalena-2026/"
   },
   "the-darques-soulside-2024": {
    "status": "none",
@@ -96088,6 +96225,21 @@
    "checked": "2026-12-07",
    "mv": 2
   },
+  "vampirella-helliday-2026-special": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17840,
+   "name": "Vampirella Helliday 2026 Special",
+   "desc": "Vampirella's life is filled with chaos agents, aliens, vampires, alien vampires, interpersonal drama, interdimensional travel, and a thirst for both knowledge and blood. With that much on her plate, even Drakulon's favorite daughter is eventually going to need a little rest and relaxation — but just because Vampi decides to take a vacation doesn't mean the chaos that follows her is going to let her be... there are bloodthirsty beings even in beautiful Barcelona, and if Vampirella is going to get any peace, she's going to have to send them all to hell!",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Dynamite Entertainment",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/vampirella-helliday-2026-special-2026/"
+  },
   "vampirella-in-make-up-to-break-up-2019": {
    "status": "none",
    "checked": "2026-12-08",
@@ -98166,6 +98318,21 @@
    "checked": "2026-12-09",
    "mv": 2
   },
+  "we-bare-bears-christmas-special-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17858,
+   "name": "We Bare Bears Christmas Special",
+   "desc": "Merry Christmas from Grizzly, Panda, and Ice Bear!\n\nTis the season for an oversized holiday special, with THREE all-new stories featuring the \"Bear Stack\" trio, who are still doing their best to blend in with human society, despite being... y'know, bears.",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Dynamite Entertainment",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/we-bare-bears-christmas-special-2026/"
+  },
   "we-called-them-giants-2024": {
    "status": "none",
    "checked": "2026-12-01",
@@ -100214,6 +100381,23 @@
    "status": "none",
    "checked": "2026-12-02",
    "mv": 2
+  },
+  "wolverine-origin-iii-the-dark-age-2026": {
+   "status": "ok",
+   "checked": "2026-12-16",
+   "mv": 2,
+   "id": 17855,
+   "name": "Wolverine: Origin III – The Dark Age",
+   "desc": "THE DARKEST PERIOD OF LOGAN'S LIFE!\n\nAfter suffering the horrors of two World Wars, the loss of loved ones and family, the biggest shock of Logan's life may be that the true horror is still yet to come. Twenty-five years after the seminal ORIGIN, writer Paul Jenkins returns to Wolverine, along with artist CAFU, to tell the never-before-revealed darkest period of Logan's history. THE DARK AGE is a harrowing tale that'll delve deep into the way Logan's mind and memories work and how this twisted experience in the 1950s created the man and mutant known today as Wolverine!",
+   "descSource": "issue1",
+   "genres": [
+    "Super-Hero"
+   ],
+   "publisher": "Marvel",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/wolverine-origin-iii-the-dark-age-2027/"
   },
   "wolverine-paradise-2026": {
    "status": "ok",
