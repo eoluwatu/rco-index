@@ -4177,6 +4177,11 @@
    "checked": "2026-12-05",
    "mv": 2
   },
+  "animal-castle-vol-3-2026": {
+   "status": "none",
+   "checked": "2026-12-22",
+   "mv": 2
+  },
   "animal-jack-2019": {
    "status": "none",
    "checked": "2026-12-08",
@@ -28861,6 +28866,21 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/escape-from-new-york-escape-from-chicago-2026/"
   },
+  "escape-from-new-york-escape-from-the-north-pole-2026": {
+   "status": "ok",
+   "checked": "2026-12-22",
+   "mv": 2,
+   "id": 17895,
+   "name": "Escape from New York: Escape from the North Pole",
+   "desc": "Mother Russia never forgets her children...\n\nHard-as-nails antihero Snake Plisskin is dragged to Camp Vincent (AKA Ellesmere Island Containment Facility), the northernmost prison in the world, after being caught smuggling contraband across the border. He’s now in the custody of the Canadian Shield, an organization tasked with patrolling the Arctic and wiping out any Soviet factions that remain following the aftermath of WWIII. Snake is an asset, and they intend to use him.\n\nHe’s given a choice: track down and rescue Soviet Geneticist Dr. Svetlana Lysenko from a Siberian Bioweapons facility where experiments have mutated into dangerous abominations, or remain on Ellesmere island… Permanently. Acclaimed writer and radio host “Fearless” Fred Kennedy (Dead Romans, Florida Hippopotamus Cocaine Massacre) and fan-favorite artist Danilo Beyruth (Frank Miller Presents: Ancient Enemies, Carnage, Ghost Rider) spearhead one of the wildest installments yet in the beloved action franchise!",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Mad Cave Studios",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/escape-from-new-york-escape-from-the-north-pole-2026/"
+  },
   "eskimo-kisses-2019": {
    "status": "none",
    "checked": "2026-12-08",
@@ -30553,6 +30573,23 @@
    "yearBegan": 2020,
    "yearEnd": null,
    "url": "https://metron.cloud/series/fantastic-four-grimm-noir-2020/"
+  },
+  "fantastic-four-incursions-2026": {
+   "status": "ok",
+   "checked": "2026-12-22",
+   "mv": 2,
+   "id": 17877,
+   "name": "Fantastic Four: Incursions",
+   "desc": "THE CATACYLSMS THAT BIRTHED SECRET WARS!\n\nA gamma-powered Fantastic Four? A cosmic-powered Bruce Banner? Can two Earths survive their heroes let alone an incursion?! When the skies turn red and a second Earth appears overhead, brilliant scientist BRUCE BANNER discovers an impossible truth: In just eight hours, two universes will collide, and both will be destroyed. As a gamma-powered FANTASTIC FOUR battles a rampaging cosmic-powered entity born from Banner's desperate mission, REED RICHARDS faces the one problem even he can't solve. In the final hours before oblivion, will MARVEL'S FIRST FAMILY save their world... or find the courage to say goodbye?",
+   "descSource": "issue1",
+   "genres": [
+    "Super-Hero"
+   ],
+   "publisher": "Marvel",
+   "seriesStatus": "Completed",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/fantastic-four-incursions-2027/"
   },
   "fantastic-four-infinity-comic-2021": {
    "status": "none",
@@ -57293,6 +57330,21 @@
    "checked": "2026-12-06",
    "mv": 2
   },
+  "monstervision-featuring-joe-bob-briggs-and-darcy-2026": {
+   "status": "ok",
+   "checked": "2026-12-22",
+   "mv": 2,
+   "id": 17897,
+   "name": "MonsterVision Featuring Joe Bob Briggs and Darcy",
+   "desc": "JOE BOB BRIGGS, the undisputed Master of the Drive-In, makes his Dynamite debut in his first-ever comic book series! Dynamite Entertainment proudly presents Monster Vision! Join Joe Bob — joined by Darcy — on an outrageous deep-fried adventure as the pair go monster hunting in the true spirit of the Drive-In! Grab a Lone Star Beer (if you're of age!) and join the fun and thrills this December...\n\nWritten by David Avallone (Elvira) and drawn by Edu Menna (Vampirella), issue #1 features covers by Kewber Baal (Vampirella, Elvira), Dave Acosta (Elvira), and Robert Hack (Archie, Doctor Who)!\n\nJoe Bob Briggs is an American syndicated film critic, writer, actor, comic performer, and horror host. He is known for having hosted Joe Bob's Drive-in Theater on The Movie Channel from 1986 to 1996, the TNT series MonsterVision from 1996 to 2000, and The Last Drive-in with Joe Bob Briggs on Shudder beginning in 2018. In 2019, he was named the Rondo Hatton Classic Horror Awards' Monster Kid of the Year, and in 2023 was inducted into the Rondo Hatton Awards' Monster Kid Hall of Fame.",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Dynamite Entertainment",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/monstervision-featuring-joe-bob-briggs-and-darcy-2026/"
+  },
   "monstress-2015": {
    "status": "ok",
    "checked": "2026-10-16",
@@ -66318,6 +66370,23 @@
    "yearBegan": 2026,
    "yearEnd": null,
    "url": "https://metron.cloud/series/red-sonja-she-devil-with-a-sword-2026/"
+  },
+  "red-sonja-solstice-special-2026": {
+   "status": "ok",
+   "checked": "2026-12-22",
+   "mv": 2,
+   "id": 17898,
+   "name": "Red Sonja: Solstice Special",
+   "desc": "Join the She-Devil of Hyrkania in a solstice celebration that turns quite bloody, truth be told! Sonja, having come into some gold, is celebrating at a tavern. It is midwinter, and people everywhere are celebrating the holiday season — but the tranquility is shattered by a trip to a cursed village, with demons, slaughter and carnage in its wake!\n\nRed Sonja writer TORUNN GRØNBEKK returns to the She-Devil, joined by artist EDSON, along with covers artists FRANCESCO MATTINA, JOSEPHINE TOMARCHIO, and cosplay by MEGAN RANDOM!",
+   "descSource": "issue1",
+   "genres": [
+    "Fantasy"
+   ],
+   "publisher": "Dynamite Entertainment",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/red-sonja-solstice-special-2026/"
   },
   "red-sonja-the-long-walk-to-oblivion-2017": {
    "status": "ok",
@@ -96083,6 +96152,21 @@
    "status": "none",
    "checked": "2026-12-06",
    "mv": 2
+  },
+  "vampire-on-aisle-6-2026": {
+   "status": "ok",
+   "checked": "2026-12-22",
+   "mv": 2,
+   "id": 17876,
+   "name": "Vampire on Aisle 6",
+   "desc": "LUKA CLAIMS TO BE A VAMPIRE. HE’S TRAPPED IN A MASCOT-THEMED SUPERSTORE, THE SUN WON’T SET FOR ANOTHER TEN HOURS, AND HE’S JUST MADE HIS FIRST KILL.\n\nAfter being bitten by a mysterious man at the end of an unfortunate week, Luka begins experiencing vampiric symptoms including a newfound bloodlust, a shattered reflection, and an unwillingness to go outside. His life begins unravelling, but not to worry: It’s All Just Meat!",
+   "descSource": "issue1",
+   "genres": [],
+   "publisher": "Image Comics",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/vampire-on-aisle-6-2026/"
   },
   "vampire-pa-bite-out-of-crime-2019": {
    "status": "none",
