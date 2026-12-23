@@ -29483,6 +29483,11 @@
    "yearEnd": 2022,
    "url": "https://metron.cloud/series/evil-ernie-2021/"
   },
+  "evil-ernie-35th-anniversary-facsimile-edition-2026": {
+   "status": "none",
+   "checked": "2026-12-23",
+   "mv": 2
+  },
   "evil-ernie-godeater-2016": {
    "status": "ok",
    "checked": "2026-10-23",
@@ -57399,6 +57404,11 @@
   "monstro-mechanica-2017": {
    "status": "none",
    "checked": "2026-12-10",
+   "mv": 2
+  },
+  "moon-deer-2026": {
+   "status": "none",
+   "checked": "2026-12-23",
    "mv": 2
   },
   "moon-girl-and-devil-dinosaur-10th-anniversary-special-2025": {
