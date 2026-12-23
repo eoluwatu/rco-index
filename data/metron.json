@@ -45320,6 +45320,23 @@
    "yearEnd": 2018,
    "url": "https://metron.cloud/series/jessica-jones-2016/"
   },
+  "jessica-jones-alias-2026": {
+   "status": "ok",
+   "checked": "2026-12-23",
+   "mv": 2,
+   "id": 17878,
+   "name": "Jessica Jones: Alias",
+   "desc": "BRIAN MICHAEL BENDIS AND MICHAEL GAYDOS RETURN TO ONE OF THEIR MOST ICONIC CREATIONS: JESSICA JONES!\n\nAfter a tumultuous tenure as First Lady of New York, Jessica is looking to get back to basics — but Marvel's premier P.I. rarely gets what she wants! When a simple abduction case drags her to the most obscure and bizarre corners of the Marvel Universe, Jessica finds herself tested like never before! Don't miss this celebration of Jessica Jones' 25th Anniversary!",
+   "descSource": "issue1",
+   "genres": [
+    "Super-Hero"
+   ],
+   "publisher": "Marvel",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/jessica-jones-alias-2027/"
+  },
   "jessica-jones-blind-spot-2020": {
    "status": "ok",
    "checked": "2026-10-22",
