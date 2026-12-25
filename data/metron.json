@@ -67077,6 +67077,23 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/return-of-the-living-dead-2024/"
   },
+  "return-of-the-living-dead-halflife-2026": {
+   "status": "ok",
+   "checked": "2026-12-25",
+   "mv": 2,
+   "id": 18668,
+   "name": "Return of the Living Dead: Halflife",
+   "desc": "The second one-shot from American Mythology set in the Return of the Living Dead universe, originally created by John Russo (Night of the Living Dead screenplay co-author) and adapted by Dan O'Bannon (Alien). This issue explores a love story set in the age of zombies as only American Mythology would bring you.",
+   "descSource": "series",
+   "genres": [
+    "Horror"
+   ],
+   "publisher": "American Mythology Productions",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/return-of-the-living-dead-halflife-2026/"
+  },
   "return-of-wolverine-2018": {
    "status": "ok",
    "checked": "2026-10-17",
@@ -69692,6 +69709,23 @@
    "status": "none",
    "checked": "2026-12-07",
    "mv": 2
+  },
+  "scary-christmas-big-nasty-surprise-2026": {
+   "status": "ok",
+   "checked": "2026-12-25",
+   "mv": 2,
+   "id": 18667,
+   "name": "Scary Christmas: Big Nasty Surprise",
+   "desc": "Time to get your stockings stuffed! Back by popular demand -- American Mythology returns with its newest holiday tradition, just in time for the horror days! SCARY CHRISTMAS is back -- and this time it’s extra-bloody good! This is one list you don’t want to make! Hide the kids! Light the fireplace! Lock up the eggnog! Santa ain’t screwing around this year! Holiday horror at its best!",
+   "descSource": "issue1",
+   "genres": [
+    "Horror"
+   ],
+   "publisher": "American Mythology Productions",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": 2026,
+   "url": "https://metron.cloud/series/scary-christmas-big-nasty-surprise-2026/"
   },
   "scattered-pages-2022": {
    "status": "none",
@@ -86461,6 +86495,11 @@
    "yearBegan": 2025,
    "yearEnd": 2025,
    "url": "https://metron.cloud/series/the-great-british-bump-off-kill-or-be-quilt-2025/"
+  },
+  "the-great-death-2027": {
+   "status": "none",
+   "checked": "2026-12-25",
+   "mv": 2
   },
   "the-great-divide-2016": {
    "status": "ok",
