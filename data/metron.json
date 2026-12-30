@@ -6106,6 +6106,23 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/artists-from-the-abyss-charlie-adlard-2026/"
   },
+  "artists-from-the-abyss-david-lapham-2026": {
+   "status": "ok",
+   "checked": "2026-12-30",
+   "mv": 2,
+   "id": 18175,
+   "name": "Artists from the Abyss: David Lapham",
+   "desc": "GASP! CHOKE! EC Comics' celebration of its boldest and bloodiest talents rages forth as comics master and Eisner Award winner David Lapham (Stray Bullets, Detective Comics) takes center stage... which is all the more anxiety-inducing when you're a humanoid insect infected with the urge to kill!\n\nRe-presenting Lapham's greatest and goriest contributions to the new EC Comics canon — featuring taut tales of tension and terror penned by collaborators J. Holtham (EC's Cruel Universe), Matt Kindt (BRZRKR), Joe R. Lansdale (Jonah Hex: Two-Gun Mojo), and more — for the first time between two covers, this ad-free special also features a brand-new, never-before-seen EC shocker illustrated by Lapham and co-written by Maria Lapham (Underheist)! BZZZ! BZZZ! There's no swatting this one away... especially since it weighs 200 pounds and is coming right for you!",
+   "descSource": "issue1",
+   "genres": [
+    "Horror"
+   ],
+   "publisher": "Oni Press",
+   "seriesStatus": "Completed",
+   "yearBegan": 2026,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/artists-from-the-abyss-david-lapham-2026/"
+  },
   "arya-2017": {
    "status": "none",
    "checked": "2026-12-06",
@@ -54092,6 +54109,23 @@
    "yearEnd": null,
    "url": "https://metron.cloud/series/marvel-winter-break-special-2026/"
   },
+  "marvel-winter-break-special-2026": {
+   "status": "ok",
+   "checked": "2026-12-30",
+   "mv": 2,
+   "id": 18174,
+   "name": "Marvel Winter Break Special 2026",
+   "desc": "HAPPY NEW YEAR FROM THE MARVEL UNIVERSE!\n\nIt's New Year's Eve, and all your favorite Marvel heroes are dressed to the nines for the BIGGEST PARTY OF THE YEAR! A cavalcade of spectacular Marvel artists will bring you some of this year's hottest heroic looks, with two super-fun, super-thematic stories to help you ring in 2027! And don't miss Wolverine setting up the world's first Avengers versus X-Men... HOCKEY GAME!",
+   "descSource": "issue1",
+   "genres": [
+    "Super-Hero"
+   ],
+   "publisher": "Marvel",
+   "seriesStatus": "Completed",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/marvel-winter-break-special-2026-2027/"
+  },
   "marvel-zero-2023": {
    "status": "ok",
    "checked": "2026-10-19",
@@ -83367,6 +83401,24 @@
    "status": "none",
    "checked": "2026-11-30",
    "mv": 2
+  },
+  "the-amazing-spider-man-symbie-2026": {
+   "status": "ok",
+   "checked": "2026-12-30",
+   "mv": 2,
+   "id": 18173,
+   "name": "The Amazing Spider-Man: Symbie",
+   "desc": "SECRET SYMBI-ORIGINS! The breakout new character of 2025, SYMBIE gets a full-length origin story! Spidey met the weird little monster in space but had no idea of the little glob's history. Take a journey back to the very beginning of the Klyntar race that led to VENOM and CARNAGE and see the journey Symbie has made. It may surprise you! PLUS: A Symbie bonus story in the spirit of the hit Infinity Comic by JACOB CHABOT!",
+   "descSource": "issue1",
+   "genres": [
+    "Humor",
+    "Super-Hero"
+   ],
+   "publisher": "Marvel",
+   "seriesStatus": "Ongoing",
+   "yearBegan": 2027,
+   "yearEnd": null,
+   "url": "https://metron.cloud/series/the-amazing-spider-man-symbie-2027/"
   },
   "the-amazing-spiderman-2015": {
    "status": "ok",
